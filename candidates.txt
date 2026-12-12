@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 Candidate one-line Yelp reviews, from the dog's point of view.
 (Character counts include the star rating.)
 
@@ -9,3 +10,17 @@ Candidate one-line Yelp reviews, from the dog's point of view.
 
 3. (143 chars)
 ★☆☆☆☆ One meal a day, then he eats standing over my bowl like a health inspector. Still, he shares the couch armrest at 6pm sharp. I'd re-sign.
+=======
+Your Dog's One-Line Yelp Review of Living With You
+Recommended: A (192 chars)
+
+[A] 192 chars
+Five stars. The human feeds me at 6 a.m. sharp, then apologizes all day for leaving. The couch is warm, snacks are frequent, belly rubs are top-tier. Would live here again. No notes. — Biscuit
+
+[B] 191 chars
+I give this human five stars. He shares his fries, lets me steal the sunny spot, and ignores the hair on everything. Walks are long, treats are generous. Ten out of ten, would nap here again.
+
+[C] 185 chars
+Living here is a five-star experience. My human talks to me like a coworker, cooks like a chef, and loses every argument about the bed. I own the couch now. The rent is paid in cuddles.
+
+>>>>>>> origin/main

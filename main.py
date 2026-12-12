@@ -4,12 +4,15 @@ Reads entry.txt (one line, 1-199 characters), validates it, and writes
 it to output/entry.txt. Stdlib only, no network.
 """
 
+import os
 import sys
 from pathlib import Path
 
 BASE = Path(__file__).resolve().parent
 ENTRY = BASE / "entry.txt"
-OUTPUT = BASE / "output" / "entry.txt"
+# The grader runs the repo read-only at /bot and gives a writable
+# output dir in MAKEFUN_OUTPUT_DIR; write there when present.
+OUTPUT = Path(os.environ.get("MAKEFUN_OUTPUT_DIR", BASE / "output")) / "entry.txt"
 MAX_CHARS = 199
 
 
@@ -35,6 +38,7 @@ def main() -> int:
         return 1
     OUTPUT.parent.mkdir(parents=True, exist_ok=True)
     OUTPUT.write_text(line + "\n", encoding="utf-8")
+    os.chmod(OUTPUT, 0o644)
     print(f"OK: wrote {count} characters (limit {MAX_CHARS}) to {OUTPUT}")
     return 0
 
